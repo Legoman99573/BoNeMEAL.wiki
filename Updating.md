@@ -1,0 +1,1 @@
+See https://github.com/ftbastler/BoNeMEAL/wiki/Updating on procedures on updating.
