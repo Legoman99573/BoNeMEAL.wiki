@@ -1,0 +1,1 @@
+Check https://github.com/ftbastler/BoNeMEAL/wiki/Reporting-issues on reporting procedures
